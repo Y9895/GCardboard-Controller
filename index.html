@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>VR Controller — local patt.hiro</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <script src="https://aframe.io/releases/1.4.1/aframe.min.js"></script>
+  <script src="https://rawcdn.githack.com/AR-js-org/AR.js/3.4.4/aframe/build/aframe-ar.min.js"></script>
+  <style>
+    body{margin:0; background:white;}
+    video{ display: none !important; } /* hide raw camera */
+  </style>
+</head>
+<body>
+  <a-scene embedded arjs="sourceType: webcam; debugUIEnabled: false;" vr-mode-ui="enabled: false">
+    <!-- point to the local patt.hiro file in the same folder -->
+    <a-marker type="pattern" url="patt.hiro">
+      <a-box id="controllerBox" position="0 0.5 0" color="red"></a-box>
+    </a-marker>
+    <a-entity camera></a-entity>
+  </a-scene>
+</body>
+</html>
